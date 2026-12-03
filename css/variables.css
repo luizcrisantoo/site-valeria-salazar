@@ -1,0 +1,9 @@
+/* Paleta da Dra. Valéria: vinho e dourado das artes */
+:root {
+  --brand: #7d2a3a; --brand-strong: #67222f; --brand-deep: #4f1a24; --gold: #f3dfc4; --accent: #d1a25a; --wine: #2f1016; --wine-deep: #200a0e;
+  --bg-1: #fcf9f8; --bg-2: #f7efef; --bg-3: #eddcde; --bg-4: #67222f; --bg-5: #561c27; --bg-6: #4f1a24; --bg-7: #371118;
+  --text: #2a1c1e; --text-muted: #5e4b4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #ecd8da; --line: #efe3e4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
